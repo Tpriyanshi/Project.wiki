@@ -1,7 +1,7 @@
 Welcome to the Project!
 ****# Description about Project ****
 
-_**# Shopping Portal Advance Version**_
+**# Shopping Portal Advance Version**
 
 ## Features of Project
 
